@@ -11,7 +11,6 @@ import {
 } from "react";
 import {
   createCombinedDocx,
-  JAPANESE_FONT_OPTIONS,
   type DocumentMargins,
   type JapaneseFontName,
   type PaperSize,
@@ -21,7 +20,7 @@ import {
   parseResponseFile,
   type ParsedResponseFile,
 } from "@/lib/manaba-response-parser";
-
+import { JAPANESE_FONT_OPTIONS } from "@/lib/document-options";
 const ACCEPTED_EXTENSIONS = ["xls", "xlsx", "csv"];
 
 function createOutputFilename(inputFilename: string): string {
