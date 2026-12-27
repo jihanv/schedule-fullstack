@@ -10,7 +10,6 @@ import {
   useState,
 } from "react";
 import {
-  createCombinedDocx,
   type DocumentMargins,
   type JapaneseFontName,
   type PaperSize,
@@ -196,6 +195,8 @@ export default function ExcelResponseCombiner() {
     setIsGenerating(true);
 
     try {
+      const { createCombinedDocx } = await import("@/lib/create-combined-docx");
+
       const blob = await createCombinedDocx(includedStudents, {
         showResponseLabels,
         fontName,
