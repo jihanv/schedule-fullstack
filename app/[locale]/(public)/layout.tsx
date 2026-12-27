@@ -12,7 +12,6 @@ import { PublicSidebar } from "@/components/public-sidebar";
 // }
 export default async function RootLayout({
   children,
-  params,
 }: LayoutProps<"/[locale]">) {
   return (
     <SidebarProvider>

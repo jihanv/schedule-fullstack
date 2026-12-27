@@ -87,7 +87,7 @@ export function PublicSidebar() {
                       normalizePath(pathname) === normalizePath(item.url)
                     }
                   >
-                    <Link href={item.url}>
+                    <Link href={item.url} prefetch={true}>
                       <item.icon className="size-4" />
                       <span>{t(item.labelKey)}</span>
                     </Link>
