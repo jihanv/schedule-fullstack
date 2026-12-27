@@ -15,10 +15,10 @@ import {
   type PaperSize,
 } from "@/lib/create-combined-docx";
 import {
-  isSubmittedStatus,
   parseResponseFile,
   type ParsedResponseFile,
 } from "@/lib/manaba-response-parser";
+import { isSubmittedStatus } from "@/lib/submission-status";
 import { JAPANESE_FONT_OPTIONS } from "@/lib/document-options";
 const ACCEPTED_EXTENSIONS = ["xls", "xlsx", "csv"];
 
